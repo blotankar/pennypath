@@ -1,0 +1,10 @@
+{
+  "name": "pennypath",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A responsive personal finance tracker built with HTML, CSS and JavaScript.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "keywords": ["finance", "budget-tracker", "personal-finance"],
+  "license": "MIT"
+}
