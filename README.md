@@ -103,37 +103,6 @@ Financial data is currently stored locally in the browser. It is not synchronize
 
 This project is a local development prototype, not a production-ready banking application. Do not enter bank passwords, card PINs or other sensitive banking credentials.
 
-## 📁 Project Structure
-
-```text
-PennyPath/
-│
-├── index.html
-├── login.html
-├── register.html
-├── auth.js
-│
-├── dashboardd.html
-├── dashboard.js
-│
-├── monthly_report.html
-├── monthly_report.js
-│
-├── server.js
-│
-└── data/
-    └── users.json
-```
-
-## 🔮 Future Improvements
-
-- Integration with UPI payment applications.
-- Automatic transaction tracking through supported financial data integrations.
-- Database integration for persistent financial records.
-- Data synchronization across multiple devices.
-- Enhanced financial analytics and spending insights.
-
----
 
 ## 📸 Screenshots
 
